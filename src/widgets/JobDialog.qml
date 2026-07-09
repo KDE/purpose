@@ -48,7 +48,8 @@ QQC2.ApplicationWindow {
 
     onClosing: {
         if (jobView.state === Purpose.PurposeJobController.Configuring
-            || jobView.state === Purpose.PurposeJobController.Running) {
+            || jobView.state === Purpose.PurposeJobController.Running
+            || jobView.state === Purpose.PurposeJobController.Error) {
             window.cancel();
         }
     }
@@ -64,10 +65,16 @@ QQC2.ApplicationWindow {
         onStateChanged: {
             switch (jobState) {
             case Purpose.PurposeJobController.Finished:
-            case Purpose.PurposeJobController.Error:
                 console.log(job.errorString);
                 window.menu.finished(job.output, job.error, job.errorString);
                 window.close();
+                break;
+            case Purpose.PurposeJobController.Error:
+                if (!jobView.handlesError) {
+                    console.log(job.errorString);
+                    window.menu.finished(job.output, job.error, job.errorString);
+                    window.close();
+                }
                 break;
             case Purpose.PurposeJobController.Cancelled:
                 window.cancel();

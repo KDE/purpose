@@ -20,6 +20,7 @@ import org.kde.coreaddons as KCoreAddons
   JobView
 */
 Item {
+    id: root
 
     /*!
       \qmlproperty AlternativesModel JobView::model
@@ -48,6 +49,8 @@ Item {
       \qmlproperty Job JobView::job
      */
     readonly property alias job: jobController.job
+
+    property bool handlesError: false
 
     implicitHeight: mainLoader.implicitHeight
 
@@ -86,6 +89,8 @@ Item {
             switch (jobController.state) {
             case PurposeJobController.Configuring:
                 return configuring;
+            case PurposeJobController.Error:
+                return root.handlesError ? configuring : null;
             case PurposeJobController.Running:
                 return running;
             default:
@@ -163,7 +168,13 @@ Item {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
 
-                Component.onCompleted: setSource(jobController.configuration.configSourceCode, jobController.configuration.data)
+                Component.onCompleted: {
+                    const data = Object.assign({}, jobController.configuration.data)
+                    if (jobController.job && jobController.job.errorString) {
+                        data["errorMessage"] = jobController.job.errorString
+                    }
+                    setSource(jobController.configuration.configSourceCode, data)
+                }
 
                 onItemChanged: {
                     var initialData = jobController.configuration.data;
@@ -177,6 +188,7 @@ Item {
                         }
                     }
                     jobController.configuration.data = initialData;
+                    root.handlesError = configLoader.item && ("errorMessage" in configLoader.item);
                 }
 
                 function dataHasChanged() {
