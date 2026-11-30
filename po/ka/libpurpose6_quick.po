@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: purpose\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 12:13+0000\n"
-"PO-Revision-Date: 2022-07-30 21:04+0200\n"
+"PO-Revision-Date: 2026-11-29 09:00+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: AlternativesView.qml:82
 #, kde-format
@@ -26,7 +26,7 @@ msgstr "გამოყენება"
 #: JobView.qml:134
 #, kde-format
 msgid "Sending…"
-msgstr ""
+msgstr "იგზავნება…"
 
 #: JobView.qml:204
 #, kde-format

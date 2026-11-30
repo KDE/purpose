@@ -1,14 +1,14 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the purpose package.
 # Luciano Montanaro <mikelima@cirulla.net>, 2019.
-# Vincenzo Reale <smart2128vr@gmail.com>, 2021.
+# SPDX-FileCopyrightText: 2021, 2026 Vincenzo Reale <smart2128vr@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: purpose\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 12:13+0000\n"
-"PO-Revision-Date: 2021-10-23 02:06+0200\n"
+"PO-Revision-Date: 2026-11-27 12:03+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 21.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: AlternativesView.qml:82
 #, kde-format
@@ -26,7 +26,7 @@ msgstr "Usa"
 #: JobView.qml:134
 #, kde-format
 msgid "Sending…"
-msgstr ""
+msgstr "Invio…"
 
 #: JobView.qml:204
 #, kde-format
