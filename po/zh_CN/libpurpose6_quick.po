@@ -25,7 +25,7 @@ msgstr "使用"
 #: JobView.qml:134
 #, kde-format
 msgid "Sending…"
-msgstr ""
+msgstr "正在发送…"
 
 #: JobView.qml:204
 #, kde-format
