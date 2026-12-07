@@ -146,12 +146,8 @@ StackView {
             model: altsModel
 
             onJobStateChanged: {
-                if (jobState === PurposeJobController.Finished) {
+                if (jobState === PurposeJobController.Finished || jobState === PurposeJobController.Error) {
                     stack.finished(jobView.job.output, jobView.job.error, jobView.job.errorString);
-                } else if (jobState === PurposeJobController.Error) {
-                    if (!jobView.handlesError) {
-                        stack.finished(jobView.job.output, jobView.job.error, jobView.job.errorString);
-                    }
                 } else if (jobState === PurposeJobController.Cancelled) {
                     stack.pop();
                 }

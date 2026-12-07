@@ -25,5 +25,17 @@ ecm_add_test(menutest.cpp
     TEST_NAME menutest
     LINK_LIBRARIES Qt6::Test KF6::PurposeWidgets)
 
+add_library(jobcontrollertestplugin MODULE jobcontrollertestplugin.cpp)
+target_link_libraries(jobcontrollertestplugin PRIVATE KF6::Purpose)
+set(jobcontrollertest_plugin_path "${CMAKE_CURRENT_BINARY_DIR}/plugins/$<CONFIG>")
+set_target_properties(jobcontrollertestplugin PROPERTIES
+    LIBRARY_OUTPUT_DIRECTORY "${jobcontrollertest_plugin_path}/kf6/purpose")
+
+ecm_add_test(jobcontrollertest.cpp
+    TEST_NAME jobcontrollertest
+    LINK_LIBRARIES Qt6::Test KF6::Purpose)
+add_dependencies(jobcontrollertest jobcontrollertestplugin)
+set_property(TEST jobcontrollertest APPEND PROPERTY ENVIRONMENT_MODIFICATION "QT_PLUGIN_PATH=path_list_prepend:${jobcontrollertest_plugin_path}")
+
 set_property(TEST menutest PROPERTY ENVIRONMENT KDE_PURPOSE_LOCAL_JOBS=1 APPEND)
 set_property(TEST alternativesmodeltest PROPERTY ENVIRONMENT KDE_PURPOSE_LOCAL_JOBS=1 APPEND)

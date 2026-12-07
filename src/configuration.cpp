@@ -157,9 +157,10 @@ QUrl Configuration::configSourceCode() const
     Q_D(const Configuration);
     if (d->m_pluginData.fileName().contains(QLatin1String("contents/code/main."))) {
         const QFileInfo fi(d->m_pluginData.fileName());
-        QDir conentsDir = fi.dir();
-        conentsDir.cdUp();
-        return QUrl::fromLocalFile(conentsDir.filePath(QStringLiteral("config/config.qml")));
+        QDir contentsDir = fi.dir();
+        contentsDir.cdUp();
+        const QString configFile = contentsDir.filePath(QStringLiteral("config/config.qml"));
+        return QFileInfo(configFile).isFile() ? QUrl::fromLocalFile(configFile) : QUrl();
     } else {
         const QString configFile =
             QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("kf6/purpose/%1_config.qml").arg(d->m_pluginData.pluginId()));

@@ -41,16 +41,10 @@ QQC2.ApplicationWindow {
         jobView.start();
     }
 
-    function cancel(): void {
-        window.menu.finished({}, 1 /* KIO::ERR_USER_CANCELED */, _tr.i18n("Configuration cancelled"));
-        window.close();
-    }
-
     onClosing: {
-        if (jobView.state === Purpose.PurposeJobController.Configuring
-            || jobView.state === Purpose.PurposeJobController.Running
-            || jobView.state === Purpose.PurposeJobController.Error) {
-            window.cancel();
+        if (jobView.jobState === Purpose.PurposeJobController.Configuring
+            || jobView.jobState === Purpose.PurposeJobController.Running) {
+            jobView.cancel();
         }
     }
 
@@ -62,22 +56,17 @@ QQC2.ApplicationWindow {
         model: window.model
         index: window.index
 
-        onStateChanged: {
+        onJobStateChanged: {
             switch (jobState) {
             case Purpose.PurposeJobController.Finished:
+            case Purpose.PurposeJobController.Error:
                 console.log(job.errorString);
                 window.menu.finished(job.output, job.error, job.errorString);
                 window.close();
                 break;
-            case Purpose.PurposeJobController.Error:
-                if (!jobView.handlesError) {
-                    console.log(job.errorString);
-                    window.menu.finished(job.output, job.error, job.errorString);
-                    window.close();
-                }
-                break;
             case Purpose.PurposeJobController.Cancelled:
-                window.cancel();
+                window.menu.finished({}, 1 /* KIO::ERR_USER_CANCELED */, _tr.i18n("Configuration cancelled"));
+                window.hide();
                 break;
             default:
                 break;

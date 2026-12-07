@@ -52,6 +52,18 @@ class PURPOSE_EXPORT Job : public KJob
      */
     Q_PROPERTY(QJsonObject output READ output WRITE setOutput NOTIFY outputChanged)
 public:
+    /*!
+     * \enum Purpose::Job::Error
+     * \since 6.34
+     *
+     * \value ReconfigureRequired Return to the plugin's configuration page
+     * if it has one. Provide a message with setErrorText() so the user knows
+     * what to correct before trying again.
+     */
+    enum Error {
+        ReconfigureRequired = KJob::UserDefinedError + 0x10000,
+    };
+
     explicit Job(QObject *parent = nullptr);
     ~Job() override;
 

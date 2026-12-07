@@ -11,9 +11,14 @@ namespace Purpose
 {
 void JobController::configure()
 {
+    if (m_state == Running) {
+        return;
+    }
+
     Q_ASSERT(m_model);
     Q_ASSERT(m_index >= 0);
 
+    m_errorMessage.clear();
     m_configuration = m_model->configureJob(m_index);
     m_configuration->setUseSeparateProcess(false);
     Q_EMIT configChanged();
@@ -28,29 +33,48 @@ void JobController::configure()
 
 void JobController::startJob()
 {
+    if (m_state == Running) {
+        return;
+    }
+
     m_job = m_configuration->createJob();
     Q_ASSERT(m_job);
-    Q_EMIT jobChanged();
 
     connect(m_job, &KJob::result, this, [this](KJob *job) {
-        if (job->error()) {
-            m_state = Error;
-        } else {
+        if (m_state != Running || m_job.data() != job) {
+            return;
+        }
+
+        if (job->error() == Job::ReconfigureRequired && !m_configuration->configSourceCode().isEmpty()) {
+            m_errorMessage = job->errorString();
+            m_state = Configuring;
+        } else if (job->error() == KJob::NoError) {
             m_state = Finished;
+        } else {
+            m_state = Error;
         }
 
         Q_EMIT stateChanged();
     });
 
-    m_job->start();
-
+    m_errorMessage.clear();
     m_state = Running;
+    Q_EMIT jobChanged();
     Q_EMIT stateChanged();
+
+    if (m_state == Running) {
+        m_job->start();
+    }
 }
 
 void JobController::cancel()
 {
+    if (m_state != Configuring && m_state != Running) {
+        return;
+    }
+
     m_state = Cancelled;
+    m_errorMessage.clear();
     Q_EMIT stateChanged();
 }
 
@@ -103,6 +127,11 @@ QString JobController::runningLabel() const
         return {};
     }
     return m_model->data(m_model->index(m_index, 0), AlternativesModel::RunningDisplayRole).toString();
+}
+
+QString JobController::errorMessage() const
+{
+    return m_errorMessage;
 }
 
 qint64 JobController::elapsedTime() const

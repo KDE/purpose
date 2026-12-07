@@ -50,12 +50,17 @@ Item {
      */
     readonly property alias job: jobController.job
 
-    property bool handlesError: false
-
     implicitHeight: mainLoader.implicitHeight
 
     function start() {
         jobController.configure()
+    }
+
+    /*!
+      Cancels the current interaction.
+     */
+    function cancel(): void {
+        jobController.cancel()
     }
 
     function formatElapsedTime(milliseconds) {
@@ -89,8 +94,6 @@ Item {
             switch (jobController.state) {
             case PurposeJobController.Configuring:
                 return configuring;
-            case PurposeJobController.Error:
-                return root.handlesError ? configuring : null;
             case PurposeJobController.Running:
                 return running;
             default:
@@ -158,6 +161,17 @@ Item {
         id: configuring
 
         ColumnLayout {
+            Kirigami.InlineMessage {
+                Layout.fillWidth: true
+                Layout.leftMargin: Kirigami.Units.largeSpacing
+                Layout.rightMargin: Kirigami.Units.largeSpacing
+                Layout.topMargin: Kirigami.Units.largeSpacing
+
+                type: Kirigami.MessageType.Error
+                text: jobController.errorMessage
+                visible: text.length > 0
+            }
+
             Loader {
                 id: configLoader
 
@@ -168,15 +182,13 @@ Item {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
 
-                Component.onCompleted: {
-                    const data = Object.assign({}, jobController.configuration.data)
-                    if (jobController.job && jobController.job.errorString) {
-                        data["errorMessage"] = jobController.job.errorString
-                    }
-                    setSource(jobController.configuration.configSourceCode, data)
-                }
+                Component.onCompleted: setSource(jobController.configuration.configSourceCode, jobController.configuration.data)
 
                 onItemChanged: {
+                    if (!item) {
+                        return;
+                    }
+
                     var initialData = jobController.configuration.data;
                     for (const i in jobController.configuration.neededArguments) {
                         const arg = jobController.configuration.neededArguments[i];
@@ -188,7 +200,6 @@ Item {
                         }
                     }
                     jobController.configuration.data = initialData;
-                    root.handlesError = configLoader.item && ("errorMessage" in configLoader.item);
                 }
 
                 function dataHasChanged() {

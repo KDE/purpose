@@ -1,0 +1,7 @@
+{
+    "KPlugin": {
+        "Name": "Job Controller Test Plugin"
+    },
+    "X-Purpose-PluginTypes": ["Export"],
+    "X-Purpose-Configuration": ["value"]
+}

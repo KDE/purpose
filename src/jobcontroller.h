@@ -7,6 +7,7 @@
 #define JOBCONTROLLER_H
 
 #include <QObject>
+#include <QPointer>
 
 #include "alternativesmodel.h"
 #include "job.h"
@@ -23,6 +24,7 @@ class PURPOSE_EXPORT JobController : public QObject
     Q_PROPERTY(Purpose::Configuration *configuration READ config NOTIFY configChanged)
     Q_PROPERTY(Purpose::Job *job READ job NOTIFY jobChanged)
     Q_PROPERTY(QString runningLabel READ runningLabel NOTIFY runningLabelChanged)
+    Q_PROPERTY(QString errorMessage READ errorMessage NOTIFY stateChanged)
 
 public:
     enum State {
@@ -48,6 +50,7 @@ public:
     Job *job() const;
 
     QString runningLabel() const;
+    QString errorMessage() const;
 
     Q_INVOKABLE qint64 elapsedTime() const;
 
@@ -68,7 +71,8 @@ private:
     int m_index = -1;
     Purpose::Configuration *m_configuration = nullptr;
     State m_state = Inactive;
-    Job *m_job = nullptr;
+    QPointer<Job> m_job;
+    QString m_errorMessage;
 };
 
 }
