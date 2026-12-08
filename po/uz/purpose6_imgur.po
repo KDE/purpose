@@ -1,0 +1,43 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: purpose6_imgur\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: imgurplugin.cpp:68 imgurplugin.cpp:70
+#, kde-format
+msgid "Upload failed: %1"
+msgstr "Yuklaş amalga oşmadi: %1"
+
+#: imgurplugin.cpp:91
+#, kde-format
+msgid "Uploading files to imgur..."
+msgstr "Fayllar imgur ga yuklanmoqda..."
+
+#: imgurplugin.cpp:143
+#, kde-format
+msgid "Imgur Upload"
+msgstr "Imgur ga yuklaş"
+
+#: imgurplugin.cpp:144
+#, kde-format
+msgid ""
+"The shared image link (<a href=\"%1\">%1</a>) has been copied to the "
+"clipboard.<br><br>If you would like to remove the uploaded image, visit <a "
+"href=\"%2\">%2</a>"
+msgstr ""
+"Ulaşilgan rasm havolasi (<a href=\"%1\">%1</a>) vaqtinçalik xotiraga "
+"nusxalandi.<br><br>Agar yuklangan rasmni olib taşlaşni istasangiz, <a href="
+"\"%2\">%2</a> sahifasiga öting"

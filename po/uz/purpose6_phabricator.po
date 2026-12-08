@@ -1,0 +1,122 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: purpose6_phabricator\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: phabricatorjobs.cpp:59 phabricatorjobs.cpp:195
+#, kde-format
+msgid "Could not find the 'arc' command"
+msgstr "«arc» buyruğini topib bölmadi"
+
+#: phabricatorjobs.cpp:117
+#, kde-format
+msgid "Could not create the new \"differential diff\""
+msgstr "Yangi «differential diff» yaratib bölmadi"
+
+#: phabricatorjobs.cpp:154
+#, kde-format
+msgid "Patch upload to Phabricator failed"
+msgstr "Yamani Phabricator ga yuklaş amalga oşmadi"
+
+#: phabricatorjobs.cpp:206
+#, kde-format
+msgid "Could not get list of differential revisions in %1"
+msgstr "%1 dagi differensial tahrirlar röyxatini olib bölmadi"
+
+#: phabricatorplugin.cpp:41
+#, kde-format
+msgid "Phabricator refuses empty patchfiles"
+msgstr "Phabricator böş yama fayllarini rad etadi"
+
+#: phabricatorplugin.cpp:46 phabricatorplugin_config.qml:60
+#, kde-format
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: phabricatorplugin.cpp:48
+#, kde-format
+msgid ""
+"Please choose between creating a new revision or updating an existing one"
+msgstr ""
+"Iltimos, yangi tahrir yaratiş yoki mavjudini yangilaş orasidan birini tanlang"
+
+#: phabricatorplugin_config.qml:28
+#, kde-format
+msgid "Update differential revision %1"
+msgstr "%1 differensial tahririni yangilaş"
+
+#: phabricatorplugin_config.qml:30
+#, kde-format
+msgid "Update differential revision"
+msgstr "Differensial tahrirni yangilaş"
+
+#: phabricatorplugin_config.qml:33
+#, kde-format
+msgid "Create new \"differential diff\""
+msgstr "Yangi «differential diff» yaratiş"
+
+#: phabricatorplugin_config.qml:35
+#, kde-format
+msgid "Create or update?"
+msgstr "Yaratiş yoki yangilaş?"
+
+#: phabricatorplugin_config.qml:70
+#, kde-format
+msgid "New Diff"
+msgstr "Yangi Diff"
+
+#: phabricatorplugin_config.qml:71
+#, kde-format
+msgid ""
+"tick this to create a new \"differential diff\" which can\n"
+"be converted online to a new differential revision"
+msgstr ""
+"onlayn tarzda yangi differensial tahrirga aylantirilişi mumkin bölgan\n"
+"yangi «differential diff» yaratiş uçun buni belgilang"
+
+#: phabricatorplugin_config.qml:78
+#, kde-format
+msgid "Update Diff"
+msgstr "Diff ni yangilaş"
+
+#: phabricatorplugin_config.qml:79
+#, kde-format
+msgid ""
+"tick this to update an existing revision,\n"
+"select one from the list below."
+msgstr ""
+"mavjud tahrirni yangilaş uçun buni belgilang,\n"
+"quyidagi röyxatdan birini tanlang."
+
+#: phabricatorplugin_config.qml:107
+#, kde-format
+msgid "Open Diff in browser"
+msgstr "Diff ni brauzerda oçiş"
+
+#: phabricatorplugin_config.qml:116
+#, kde-format
+msgid "Summary of the update to %1:"
+msgstr "%1 ga kiritilgan yangilanişning qisqaça mazmuni:"
+
+#: phabricatorplugin_config.qml:117
+#, kde-format
+msgid "Summary of the update"
+msgstr "Yangilanişning qisqaça mazmuni"
+
+#: phabricatorplugin_config.qml:126
+#, kde-format
+msgid "patch updated through %1 and the Purpose/Phabricator plugin"
+msgstr "yama %1 va Purpose/Phabricator plagini orqali yangilandi"
