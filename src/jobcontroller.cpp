@@ -41,7 +41,7 @@ void JobController::startJob()
     Q_ASSERT(m_job);
 
     connect(m_job, &KJob::result, this, [this](KJob *job) {
-        if (m_state != Running || m_job.data() != job) {
+        if (m_state != Running || m_job != job) {
             return;
         }
 
