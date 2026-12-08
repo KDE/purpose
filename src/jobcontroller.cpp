@@ -69,10 +69,6 @@ void JobController::startJob()
 
 void JobController::cancel()
 {
-    if (m_state != Configuring && m_state != Running) {
-        return;
-    }
-
     m_state = Cancelled;
     m_errorMessage.clear();
     Q_EMIT stateChanged();
