@@ -184,11 +184,7 @@ Item {
 
                 Component.onCompleted: setSource(jobController.configuration.configSourceCode, jobController.configuration.data)
 
-                onItemChanged: {
-                    if (!item) {
-                        return;
-                    }
-
+                onLoaded: {
                     var initialData = jobController.configuration.data;
                     for (const i in jobController.configuration.neededArguments) {
                         const arg = jobController.configuration.neededArguments[i];
