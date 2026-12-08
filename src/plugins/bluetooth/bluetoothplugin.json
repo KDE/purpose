@@ -51,6 +51,7 @@
                 "Name[tg]": "Николас Фелла (Nicolas Fella)",
                 "Name[tr]": "Nicolas Fella",
                 "Name[uk]": "Nicolas Fella",
+                "Name[uz]": "Nicolas Fella",
                 "Name[zh_CN]": "Nicolas Fella",
                 "Name[zh_TW]": "Nicolas Fella"
             }
@@ -107,6 +108,7 @@
         "Description[tg]": "Фиристодан ба воситаи Bluetooth",
         "Description[tr]": "Bluetooth ile gönder",
         "Description[uk]": "Надсилання за допомогою Bluetooth",
+        "Description[uz]": "Bluetooth orqali yuboriş",
         "Description[zh_CN]": "通过蓝牙发送",
         "Description[zh_TW]": "透過藍牙傳送",
         "Icon": "preferences-system-bluetooth",
@@ -162,6 +164,7 @@
         "Name[tg]": "Фиристодан ба воситаи Bluetooth",
         "Name[tr]": "Bluetooth ile Gönder",
         "Name[uk]": "Надсилання за допомогою Bluetooth",
+        "Name[uz]": "Bluetooth orqali yuboriş",
         "Name[zh_CN]": "通过蓝牙发送",
         "Name[zh_TW]": "透過藍牙傳送"
     },
@@ -216,6 +219,7 @@
     "X-Purpose-ActionDisplay[tg]": "Фиристодан ба воситаи Bluetooth...",
     "X-Purpose-ActionDisplay[tr]": "Bluetooth ile Gönder…",
     "X-Purpose-ActionDisplay[uk]": "Надіслати за допомогою Bluetooth…",
+    "X-Purpose-ActionDisplay[uz]": "Bluetooth orqali yuboriş...",
     "X-Purpose-ActionDisplay[zh_CN]": "通过蓝牙发送...",
     "X-Purpose-ActionDisplay[zh_TW]": "透過藍牙傳送…",
     "X-Purpose-Configuration": [

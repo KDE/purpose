@@ -51,6 +51,7 @@
                 "Name[tg]": "Николас Фелла (Nicolas Fella)",
                 "Name[tr]": "Nicolas Fella",
                 "Name[uk]": "Nicolas Fella",
+                "Name[uz]": "Nicolas Fella",
                 "Name[zh_CN]": "Nicolas Fella",
                 "Name[zh_TW]": "Nicolas Fella"
             }
@@ -106,6 +107,7 @@
         "Description[tg]": "Фиристодани SMS ба воситаи KDE Connect",
         "Description[tr]": "KDE Connect ile SMS olarak gönder",
         "Description[uk]": "Надсилання SMS за допомогою KDE Connect",
+        "Description[uz]": "KDE Connect orqali SMS yuboriş",
         "Description[zh_CN]": "通过 KDE Connect 发送短信",
         "Description[zh_TW]": "透過 KDE Connect 傳送簡訊",
         "Icon": "kdeconnect-symbolic",
@@ -160,6 +162,7 @@
         "Name[tg]": "Фиристодани SMS ба воситаи KDE Connect",
         "Name[tr]": "KDE Connect ile SMS Olarak Gönder",
         "Name[uk]": "Надсилання SMS за допомогою KDE Connect",
+        "Name[uz]": "KDE Connect orqali SMS yuboriş",
         "Name[zh_CN]": "通过 KDE Connect 发送短信",
         "Name[zh_TW]": "透過 KDE Connect 傳送簡訊"
     },
@@ -213,6 +216,7 @@
     "X-Purpose-ActionDisplay[tg]": "Фиристодани SMS ба воситаи KDE Connect...",
     "X-Purpose-ActionDisplay[tr]": "KDE Connect ile SMS Olarak Gönder…",
     "X-Purpose-ActionDisplay[uk]": "Надіслати SMS за допомогою KDE Connect…",
+    "X-Purpose-ActionDisplay[uz]": "KDE Connect orqali SMS yuboriş...",
     "X-Purpose-ActionDisplay[zh_CN]": "通过 KDE Connect 发送短信...",
     "X-Purpose-ActionDisplay[zh_TW]": "透過 KDE Connect 傳送簡訊…",
     "X-Purpose-Configuration": [],

@@ -52,6 +52,7 @@
                 "Name[tg]": "Алекс Пол (Aleix Pol)",
                 "Name[tr]": "Aleix Pol",
                 "Name[uk]": "Aleix Pol",
+                "Name[uz]": "Aleix Pol",
                 "Name[zh_CN]": "Aleix Pol",
                 "Name[zh_TW]": "Aleix Pol"
             }
@@ -107,6 +108,7 @@
         "Description[tg]": "Фиристодан ба воситаи KDE Connect",
         "Description[tr]": "KDE Connect ile gönder",
         "Description[uk]": "Надіслати за допомогою KDE Connect",
+        "Description[uz]": "KDE Connect orqali yuboriş",
         "Description[zh_CN]": "通过 KDE Connect 发送",
         "Description[zh_TW]": "透過 KDE Connect 傳送",
         "Icon": "kdeconnect-symbolic",
@@ -148,6 +150,7 @@
         "Name[ta]": "சாதனத்திற்கு அனுப்பு",
         "Name[tr]": "Aygıta Gönder",
         "Name[uk]": "Надіслати на пристрій",
+        "Name[uz]": "Qurilmaga yuboriş",
         "Name[zh_CN]": "发送到设备",
         "Name[zh_TW]": "傳送到裝置"
     },
@@ -189,6 +192,7 @@
     "X-Purpose-ActionDisplay[tr]": "Aygıta Gönder…",
     "X-Purpose-ActionDisplay[ug]": "ئۈسكۈنىگە يوللا…",
     "X-Purpose-ActionDisplay[uk]": "Надіслати на пристрій…",
+    "X-Purpose-ActionDisplay[uz]": "Qurilmaga yuboriş…",
     "X-Purpose-ActionDisplay[zh_CN]": "发送到设备…",
     "X-Purpose-ActionDisplay[zh_TW]": "傳送到裝置…",
     "X-Purpose-Configuration": [

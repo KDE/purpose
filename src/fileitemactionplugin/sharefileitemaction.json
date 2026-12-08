@@ -51,6 +51,7 @@
                 "Name[tg]": "Николас Фелла (Nicolas Fella)",
                 "Name[tr]": "Nicolas Fella",
                 "Name[uk]": "Nicolas Fella",
+                "Name[uz]": "Nicolas Fella",
                 "Name[zh_CN]": "Nicolas Fella",
                 "Name[zh_TW]": "Nicolas Fella"
             }
@@ -106,6 +107,7 @@
         "Description[tg]": "Мубодила кардан тавассути Purpose",
         "Description[tr]": "Purpose kullararak paylaş",
         "Description[uk]": "Оприлюднити за допомогою Purpose",
+        "Description[uz]": "Purpose yordamida ulaşiş",
         "Description[zh_CN]": "使用 Purpose 分享",
         "Description[zh_TW]": "使用 Purpose 分享",
         "Icon": "document-share",
@@ -165,6 +167,7 @@
         "Name[tr]": "Paylaş",
         "Name[ug]": "ھەمبەھىر",
         "Name[uk]": "Оприлюднити",
+        "Name[uz]": "Ulaşiş",
         "Name[zh_CN]": "分享",
         "Name[zh_TW]": "分享",
         "ServiceTypes": [

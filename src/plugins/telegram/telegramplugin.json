@@ -51,6 +51,7 @@
                 "Name[tg]": "Николас Фелла (Nicolas Fella)",
                 "Name[tr]": "Nicolas Fella",
                 "Name[uk]": "Nicolas Fella",
+                "Name[uz]": "Nicolas Fella",
                 "Name[zh_CN]": "Nicolas Fella",
                 "Name[zh_TW]": "Nicolas Fella"
             }
@@ -106,6 +107,7 @@
         "Description[tg]": "Фиристодан ба воситаи Telegram",
         "Description[tr]": "Telegram ile gönder",
         "Description[uk]": "Надсилання за допомогою Telegram",
+        "Description[uz]": "Telegram orqali yuboriş",
         "Description[zh_CN]": "通过 Telegram 发送",
         "Description[zh_TW]": "透過 Telegram 傳送",
         "Icon": "org.telegram.desktop-symbolic",
@@ -161,6 +163,7 @@
         "Name[tg]": "Фиристодан ба воситаи Telegram",
         "Name[tr]": "Telegram ile Gönder",
         "Name[uk]": "Надсилання за допомогою Telegram",
+        "Name[uz]": "Telegram orqali yuboriş",
         "Name[zh_CN]": "通过 Telegram 发送",
         "Name[zh_TW]": "透過 Telegram 傳送"
     },
@@ -215,6 +218,7 @@
     "X-Purpose-ActionDisplay[tg]": "Фиристодан ба воситаи Telegram...",
     "X-Purpose-ActionDisplay[tr]": "Telegram ile Gönder…",
     "X-Purpose-ActionDisplay[uk]": "Надіслати за допомогою Telegram…",
+    "X-Purpose-ActionDisplay[uz]": "Telegram orqali yuboriş...",
     "X-Purpose-ActionDisplay[zh_CN]": "通过 Telegram 发送...",
     "X-Purpose-ActionDisplay[zh_TW]": "透過 Telegram 傳送…",
     "X-Purpose-Configuration": [],

@@ -48,6 +48,7 @@
                 "Name[ta]": "காய் ஊவே புரோலிக்",
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
             }
@@ -100,6 +101,7 @@
         "Description[ta]": "இந்த இணைப்பிற்கான QR குறியை உருவாக்கும்",
         "Description[tr]": "Bu bağlantı için bir karekod oluştur",
         "Description[uk]": "Створити QR-код для цього посилання",
+        "Description[uz]": "Uşbu havola uçun QR kod yaratiş",
         "Description[zh_CN]": "生成此链接的二维码",
         "Description[zh_TW]": "為這個連結產生 QR 碼",
         "Icon": "view-barcode-qr",
@@ -141,6 +143,7 @@
         "Name[ta]": "QR குறியை உருவாக்கு",
         "Name[tr]": "Karekod Üret",
         "Name[uk]": "Створити QR-код",
+        "Name[uz]": "QR kod yaratiş",
         "Name[zh_CN]": "生成二维码",
         "Name[zh_TW]": "產生 QR 碼"
     },
@@ -191,6 +194,7 @@
     "X-Purpose-ActionDisplay[ta]": "QR குறியை உருவாக்கு",
     "X-Purpose-ActionDisplay[tr]": "Karekod Oluştur",
     "X-Purpose-ActionDisplay[uk]": "Створити QR-код",
+    "X-Purpose-ActionDisplay[uz]": "QR kod yaratiş",
     "X-Purpose-ActionDisplay[zh_CN]": "生成二维码",
     "X-Purpose-ActionDisplay[zh_TW]": "產生 QR 碼",
     "X-Purpose-Configuration": [

@@ -43,6 +43,7 @@
                 "Name[ta]": "அலேயிக்சு போல் கொன்ஸாலெசு",
                 "Name[tr]": "Aleix Pol Gonzalez",
                 "Name[uk]": "Aleix Pol Gonzalez",
+                "Name[uz]": "Aleix Pol Gonzalez",
                 "Name[zh_CN]": "Aleix Pol Gonzalez",
                 "Name[zh_TW]": "Aleix Pol Gonzalez"
             }
@@ -89,6 +90,7 @@
         "Description[ta]": "பிடிப்புப்பலகைக்கு நகலெடுக்கும்",
         "Description[tr]": "Panoya kopyalar",
         "Description[uk]": "Копіює до буфера обміну даними",
+        "Description[uz]": "Vaqtinçalik xotiraga nusxalaydi",
         "Description[zh_CN]": "复制到剪贴板",
         "Description[zh_TW]": "將內容複製到剪貼簿中",
         "Icon": "edit-copy-symbolic",
@@ -118,6 +120,7 @@
         "Name[sr]": "Копирај у клипборд",
         "Name[tr]": "Panoya Kopyala",
         "Name[uk]": "Скопіювати до буфера",
+        "Name[uz]": "Almaşuv buferiga nusxalaş",
         "Name[zh_CN]": "复制到剪贴板",
         "Name[zh_TW]": "複製到剪貼簿"
     },
@@ -163,6 +166,7 @@
     "X-Purpose-ActionDisplay[tr]": "Panoya Kopyala",
     "X-Purpose-ActionDisplay[ug]": "چاپلاش تاختىسىغا كۆچۈر",
     "X-Purpose-ActionDisplay[uk]": "Скопіювати до буфера",
+    "X-Purpose-ActionDisplay[uz]": "Almaşuv buferiga nusxalaş",
     "X-Purpose-ActionDisplay[zh_CN]": "复制到剪贴板",
     "X-Purpose-ActionDisplay[zh_TW]": "複製到剪貼簿",
     "X-Purpose-Configuration": [],
