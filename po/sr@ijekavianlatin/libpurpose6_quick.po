@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: libpurpose_quick\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 12:13+0000\n"
-"PO-Revision-Date: 2026-10-06 08:03+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -25,7 +25,7 @@ msgstr "Upotrijebi"
 #: JobView.qml:134
 #, kde-format
 msgid "Sending…"
-msgstr ""
+msgstr "Šaljem…"
 
 #: JobView.qml:204
 #, kde-format
