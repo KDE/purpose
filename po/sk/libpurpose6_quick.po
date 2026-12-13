@@ -24,7 +24,7 @@ msgstr "Použiť"
 #: JobView.qml:134
 #, kde-format
 msgid "Sending…"
-msgstr ""
+msgstr "Odosiela sa…"
 
 #: JobView.qml:204
 #, kde-format
