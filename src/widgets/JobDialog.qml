@@ -41,12 +41,7 @@ QQC2.ApplicationWindow {
         jobView.start();
     }
 
-    onClosing: {
-        if (jobView.jobState === Purpose.PurposeJobController.Configuring
-            || jobView.jobState === Purpose.PurposeJobController.Running) {
-            jobView.cancel();
-        }
-    }
+    onClosing: jobView.__jobController.cancel()
 
     Purpose.JobView {
         id: jobView

@@ -50,17 +50,13 @@ Item {
      */
     readonly property alias job: jobController.job
 
+    // Used by the widgets JobDialog.
+    readonly property alias __jobController: jobController
+
     implicitHeight: mainLoader.implicitHeight
 
     function start() {
         jobController.configure()
-    }
-
-    /*!
-      Cancels the current interaction.
-     */
-    function cancel(): void {
-        jobController.cancel()
     }
 
     function formatElapsedTime(milliseconds) {
