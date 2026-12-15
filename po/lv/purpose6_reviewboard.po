@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the purpose package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: purpose\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2024-12-19 15:10+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -50,13 +51,13 @@ msgstr "Neizdevās iegūt pārskatu sarakstu"
 #: reviewboardjobs.cpp:372
 #, kde-format
 msgid "Could not set metadata"
-msgstr "Neizdevās nosūtīt metadatus"
+msgstr "Neizdevās iestatīt metadatus"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: reviewboardplugin_config.qml:34 reviewpatch.ui:26
 #, kde-format
 msgid "Server:"
-msgstr "-Serveris:"
+msgstr "Serveris:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: reviewboardplugin_config.qml:42 reviewpatch.ui:65
@@ -102,7 +103,7 @@ msgstr "/"
 #: reviewpatch.ui:46
 #, kde-format
 msgid "Where this project was checked out from"
-msgstr "No kurienes šis projekts ir paņemts"
+msgstr "No kurienes šis projekts ir izrakstīts"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: reviewpatch.ui:56

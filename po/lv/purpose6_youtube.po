@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the purpose package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: purpose\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-05-09 00:40+0000\n"
-"PO-Revision-Date: 2024-12-19 09:43+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: youtubejobcomposite.cpp:58
 #, kde-format
 msgid "No YouTube account configured in your accounts."
-msgstr "Jūsu kontos nav konfigurēts „YouTube“ konts"
+msgstr "Jūsu kontos nav konfigurēts „YouTube“ konts."
 
 #: youtubeplugin_config.qml:28
 #, kde-format

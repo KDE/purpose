@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the purpose package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: purpose\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2024-12-19 14:25+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -52,13 +53,12 @@ msgstr "nezināms"
 #, kde-format
 msgid ""
 "Please choose between creating a new revision or updating an existing one"
-msgstr ""
-"Izvēlieties starp jaunas revīzijas izveidošanas vai pastāvošās atjaunināšanas"
+msgstr "Izvēlieties, vai izveidot jaunu revīziju vai atjaunināt esošo"
 
 #: phabricatorplugin_config.qml:28
 #, kde-format
 msgid "Update differential revision %1"
-msgstr "Atjaunot atšķirīgu revīziju %1"
+msgstr "Atjaunināt atšķirību revīziju %1"
 
 #: phabricatorplugin_config.qml:30
 #, kde-format
@@ -68,7 +68,7 @@ msgstr "Atjaunināt atšķirīgo revīziju"
 #: phabricatorplugin_config.qml:33
 #, kde-format
 msgid "Create new \"differential diff\""
-msgstr "Izvaidot jaunu „differential diff“"
+msgstr "Izveidot jaunu „differential diff“"
 
 #: phabricatorplugin_config.qml:35
 #, kde-format
@@ -106,12 +106,12 @@ msgstr ""
 #: phabricatorplugin_config.qml:107
 #, kde-format
 msgid "Open Diff in browser"
-msgstr "Atvērt „dif“ pārlūkprogrammā"
+msgstr "Atvērt „diff“ pārlūkprogrammā"
 
 #: phabricatorplugin_config.qml:116
 #, kde-format
 msgid "Summary of the update to %1:"
-msgstr "Izveidot %1 atjauninājuma kopsavilkumu:"
+msgstr "„%1“ atjauninājuma kopsavilkums:"
 
 #: phabricatorplugin_config.qml:117
 #, kde-format
