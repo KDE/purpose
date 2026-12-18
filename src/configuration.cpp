@@ -148,7 +148,7 @@ Purpose::Job *Configuration::createJob()
     job->setData(d->m_inputData);
     job->setProperty("outputArgs", d->m_pluginType.value(QLatin1String("X-Purpose-OutboundArguments")));
 
-    connect(job, &Purpose::Job::finished, &ConfigurationPrivate::checkJobFinish);
+    connect(job, &Purpose::Job::finished, job, &ConfigurationPrivate::checkJobFinish);
     return job;
 }
 

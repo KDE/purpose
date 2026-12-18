@@ -55,7 +55,7 @@ ShareFileItemAction::~ShareFileItemAction()
     // TODO KF6 Remove this compatibility block
     // In case our instance is deleted, but the job isn't finished we fall back to a notification
     if (!m_isFinished) {
-        QObject::connect(m_menu, &Purpose::Menu::finished, [](const QJsonObject &output, int errorCode, const QString &errorMessage) {
+        QObject::connect(m_menu, &Purpose::Menu::finished, m_menu, [](const QJsonObject &output, int errorCode, const QString &errorMessage) {
             if (errorCode == 0 || errorCode == KIO::ERR_USER_CANCELED) {
                 if (output.contains(QLatin1String("url"))) {
                     QDesktopServices::openUrl(QUrl(output.value(QLatin1String("url")).toString()));
