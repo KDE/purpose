@@ -7,7 +7,6 @@
 #define JOBCONTROLLER_H
 
 #include <QObject>
-#include <QPointer>
 
 #include "alternativesmodel.h"
 #include "job.h"
@@ -71,7 +70,7 @@ private:
     int m_index = -1;
     Purpose::Configuration *m_configuration = nullptr;
     State m_state = Inactive;
-    QPointer<Job> m_job;
+    Job *m_job = nullptr;
     QString m_errorMessage;
 };
 

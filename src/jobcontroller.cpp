@@ -42,6 +42,13 @@ void JobController::startJob()
     m_job = m_configuration->createJob();
     Q_ASSERT(m_job);
 
+    connect(m_job, &QObject::destroyed, this, [this](QObject *job) {
+        if (m_job == job) {
+            m_job = nullptr;
+            Q_EMIT jobChanged();
+        }
+    });
+
     connect(m_job, &KJob::result, this, [this](KJob *job) {
         if (m_state != Running || m_job != job) {
             return;
