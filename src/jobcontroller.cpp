@@ -11,6 +11,8 @@ namespace Purpose
 {
 void JobController::configure()
 {
+    // Purpose::Menu reuses the same dialog for subsequent actions. Keep the
+    // running job's configuration in case it requests reconfiguration.
     if (m_state == Running) {
         return;
     }
