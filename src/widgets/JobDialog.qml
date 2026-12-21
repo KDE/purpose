@@ -41,6 +41,10 @@ QQC2.ApplicationWindow {
         jobView.start();
     }
 
+    function cancel(): void {
+        window.close();
+    }
+
     onClosing: jobView.__jobController.cancel()
 
     Purpose.JobView {
