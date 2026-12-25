@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: purpose\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 12:13+0000\n"
+"POT-Creation-Date: 2026-12-24 01:44+0000\n"
 "PO-Revision-Date: 2026-11-29 09:00+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -23,12 +23,12 @@ msgstr ""
 msgid "Use"
 msgstr "გამოყენება"
 
-#: JobView.qml:134
+#: JobView.qml:138
 #, kde-format
 msgid "Sending…"
 msgstr "იგზავნება…"
 
-#: JobView.qml:204
+#: JobView.qml:219
 #, kde-format
 msgid ""
 "Failed to load the configuration page for this action:\n"
@@ -39,12 +39,12 @@ msgstr ""
 "\n"
 "%1"
 
-#: JobView.qml:217
+#: JobView.qml:232
 #, kde-format
 msgid "Send"
 msgstr "გაგზავნა"
 
-#: JobView.qml:225
+#: JobView.qml:240
 #, kde-format
 msgid "Cancel"
 msgstr "გაუქმენა"

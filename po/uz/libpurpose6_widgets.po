@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpurpose6_widgets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-26 00:41+0000\n"
+"POT-Creation-Date: 2026-12-24 01:44+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 msgid "Send File"
 msgstr "Fayl yuboriş"
 
-#: JobDialog.qml:45
+#: JobDialog.qml:67
 #, kde-format
 msgid "Configuration cancelled"
 msgstr "Konfiguratsiya bekor qilindi"
